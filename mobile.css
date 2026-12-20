@@ -1,0 +1,494 @@
+@media (max-width: 700px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    /* HEADER */
+    .top {
+        flex-direction: row;
+        min-height: 50px;
+        padding: 5px 3%;
+        gap: 10px;
+    }
+
+    .brand {
+        width: 130px;
+        height: auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* GENERAL STYLING */
+    section {
+        padding: 25px 5%;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    /* HOME PAGE */
+    #home .hero {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #home .hero>img {
+        min-height: 0;
+        height: 100%;
+    }
+
+    .creator-content {
+        padding: 12px;
+    }
+
+    .creator-content p {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .center {
+        padding: 25px 5%;
+    }
+
+    .home-links {
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .home-links a {
+        min-width: 65px;
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+
+    /* ABOUT PAGE */
+    .split {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .portrait {
+        width: 100%;
+        max-width: 160px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-width: 4px;
+    }
+
+    .columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    #connect {
+        margin: 10px auto;
+    }
+
+    .tag {
+        font-size: 15px;
+        padding: 5px 10px;
+    }
+
+    /* PROJECTS PAGE */
+    .projects-section {
+        padding: 25px 5%;
+    }
+
+    .projects-title {
+        font-size: 45px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .project-card {
+        padding: 15px;
+        border-bottom-width: 4px;
+    }
+
+    .project-card h3 {
+        font-size: 22px;
+    }
+
+    .project-card h4 {
+        font-size: 17px;
+    }
+
+    .project-card p {
+        font-size: 15px;
+    }
+
+    .project-button {
+        font-size: 15px;
+        padding: 8px 15px;
+        margin-top: 15px;
+    }
+
+    /* BARUCH */
+    .baruch-page {
+        padding: 25px 5%;
+    }
+
+    .baruch-page h1 {
+        font-size: 40px;
+    }
+
+    .baruch-page h2 {
+        font-size: 24px;
+    }
+
+    .baruch-page p {
+        font-size: 16px;
+    }
+
+    .baruch-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+    }
+
+    .baruch-grid .gallery-item {
+        padding: 10px;
+    }
+
+    .baruch-grid h3 {
+        font-size: 18px;
+    }
+
+    .baruch-grid img {
+        height: 100px;
+    }
+
+    .baruch-grid .gallery-link {
+        font-size: 15px;
+    }
+
+    /* BARUCH GALLERIES */
+    .logos-section {
+        padding: 25px 5%;
+    }
+
+    .logos-section h1 {
+        font-size: 40px;
+    }
+
+    .logos-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+    }
+
+    .logo-card {
+        padding: 10px;
+    }
+
+    .logo-card img {
+        height: 100px;
+    }
+
+    .forms-section {
+        padding: 25px 5%;
+    }
+
+    .forms-section h1 {
+        font-size: 40px;
+    }
+
+    .forms-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .form-card {
+        padding: 10px;
+    }
+
+    .infographics-section {
+        padding: 25px 5%;
+    }
+
+    .infographics-section h1 {
+        font-size: 40px;
+    }
+
+    .infographics-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+    }
+
+    .infographic-card {
+        padding: 10px;
+    }
+
+    /* ADDISON SOAPWORKS */
+    .addison-section {
+        padding: 25px 5%;
+    }
+
+    .addison-section h1 {
+        font-size: 40px;
+    }
+
+    .addison-section h2 {
+        font-size: 24px;
+    }
+
+    .addison-section p {
+        font-size: 16px;
+    }
+
+    .addison-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .addison-card {
+        padding: 10px;
+    }
+
+    .addison-grid .gallery-item {
+        padding: 10px;
+    }
+
+    .addison-grid .gallery-item h3 {
+        font-size: 20px;
+    }
+
+    .addison-grid .gallery-item img {
+        height: 130px;
+    }
+
+    .addison-grid .gallery-link {
+        font-size: 15px;
+    }
+
+    /* INTERIORS BY CYN */
+    .interiors-section {
+        padding: 25px 5%;
+    }
+
+    .interiors-section h1 {
+        font-size: 40px;
+    }
+
+    .interiors-section h2 {
+        font-size: 24px;
+    }
+
+    .interiors-section p {
+        font-size: 16px;
+    }
+
+    .interiors-grid {
+        max-width: 220px;
+    }
+
+    .interiors-grid img {
+        height: 150px;
+    }
+
+    .interiors-logos-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .interiors-card {
+        padding: 10px;
+    }
+
+    /* PHOTOGRAPHERS OF MACAULAY */
+    .photographers-section {
+        padding: 25px 5%;
+    }
+
+    .photographers-section h1 {
+        font-size: 40px;
+    }
+
+    .photographers-section h2 {
+        font-size: 24px;
+    }
+
+    .photographers-section p {
+        font-size: 16px;
+    }
+
+    .photographers-grid {
+        max-width: 220px;
+    }
+
+    .photographers-grid img {
+        height: 150px;
+    }
+
+    .photographers-flyers-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .photographers-card {
+        padding: 10px;
+    }
+
+    /* MORE PAGE */
+    .more-section {
+        min-height: 300px;
+        padding: 30px 5% 50px;
+    }
+
+    .more-section h1 {
+        font-size: 50px;
+        margin-bottom: 30px;
+    }
+
+    .more-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        max-width: 100%;
+        gap: 15px;
+        margin: 30px auto;
+    }
+
+    .posters-box {
+        font-size: 23px;
+        height: 110px;
+    }
+
+    .evites-box {
+        font-size: 23px;
+        height: 110px;
+    }
+
+    .film-box {
+        font-size: 23px;
+        height: 110px;
+    }
+
+    .more-star {
+        width: 65px;
+        left: 10%;
+        top: 10px;
+    }
+
+    .more-yay {
+        width: 65px;
+        right: 10%;
+        top: 10px;
+    }
+
+    /* POSTERS, EVITES AND FILMS */
+    .poster-heading {
+        font-size: 45px;
+        padding: 10px;
+    }
+
+    .poster-section {
+        padding: 20px 5% 35px;
+        min-height: 0;
+    }
+
+    .poster-intro {
+        font-size: 17px;
+        margin-bottom: 15px;
+    }
+
+    /* CAROUSEL */
+    .poster-carousel {
+        display: flex;
+        height: auto;
+        gap: 15px;
+        padding: 15px 10px;
+        margin: 20px auto;
+    }
+
+    .manual-slide {
+        flex: 0 0 40%;
+        height: 220px;
+    }
+
+    .carousel-poster {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* PROJECTS */
+    .individual-project {
+        padding: 20px 6% 40px;
+    }
+
+    .poster-title {
+        font-size: 26px;
+    }
+
+    .poster-year {
+        font-size: 23px;
+        font-weight: 600;
+    }
+
+    .poster-application {
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .poster-description {
+        font-size: 17px;
+        line-height: 1.5;
+        margin: 15px 0;
+    }
+
+    .poster-project-image {
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    .film-video {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .poster-back {
+        font-size: 17px;
+        padding: 8px 20px;
+        margin-top: 25px;
+    }
+
+    /* FOOTER */
+    footer {
+        min-height: 150px;
+        padding: 0 4%;
+        gap: 10px;
+    }
+
+    .footer-logo {
+        width: 78%;
+        height: auto;
+        max-height: none;
+    }
+
+    .footer-icons {
+        gap: 12px;
+    }
+
+    .footer-icons img {
+        width: 30px;
+        height: 30px;
+    }
+
+}

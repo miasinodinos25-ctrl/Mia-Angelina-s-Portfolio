@@ -1,0 +1,529 @@
+/* MORE PAGE */
+
+.more-section {
+    background-color: #a64765;
+    padding: 60px 8% 100px;
+    text-align: center;
+    min-height: 550px;
+    position: relative;
+    overflow: hidden;
+}
+
+.more-section h1 {
+    font-family: 'Satisfy', cursive;
+    font-size: 90px;
+    color: #abd4d3;
+    margin: 0 0 60px;
+}
+
+.more-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 45px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.posters-box {
+    background-color: #fcebf5;
+    color: #983858;
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 50px;
+    height: 250px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transform: rotate(-8deg);
+    transition: transform 0.4s ease,
+                background-color 0.4s ease,
+                color 0.4s ease;
+}
+
+.posters-box:hover {
+    background-color: #abd4d3;
+    color: #301c26;
+    transform: rotate(8deg);
+}
+
+.evites-box {
+    background-color: #fcebf5;
+    color: #983858;
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 50px;
+    height: 250px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transform: rotate(6deg);
+    transition: transform 0.4s ease,
+                background-color 0.4s ease,
+                color 0.4s ease;
+}
+
+.evites-box:hover {
+    background-color: #abd4d3;
+    color: #301c26;
+    transform: rotate(-8deg);
+}
+
+.film-box {
+    background-color: #fcebf5;
+    color: #983858;
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 50px;
+    height: 250px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transform: rotate(-6deg);
+    transition: transform 0.4s ease,
+                background-color 0.4s ease,
+                color 0.4s ease;
+}
+
+.film-box:hover {
+    background-color: #abd4d3;
+    color: #301c26;
+    transform: rotate(8deg);
+}
+
+.more-star {
+    position: absolute;
+    width: 160px;
+    top: 15px;
+    left: 18%;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+.more-yay {
+    position: absolute;
+    width: 140px;
+    top: 15px;
+    right: 18%;
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+.poster-heading {
+    background-color: #abd4d3;
+    color: #301c26;
+    font-family: 'Satisfy', cursive;
+    font-size: 75px;
+    font-weight: normal;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+}
+
+/* CAROUSEL SECTION */
+.poster-section {
+    background-color: #fcebf5;
+    padding: 40px 8% 70px;
+    text-align: center;
+    min-height: 550px;
+}
+
+.poster-intro {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 25px;
+    color: #301c26;
+    margin: 0 0 40px;
+}
+
+.poster-carousel {
+    position: relative;
+    height: 500px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.carousel-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* POSTERS AND EVITES CAROUSEL */
+.four-slide-one {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: four-rotate 16s infinite;
+}
+
+.four-slide-two {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: four-rotate 16s infinite;
+    animation-delay: -12s;
+}
+
+.four-slide-three {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: four-rotate 16s infinite;
+    animation-delay: -8s;
+}
+
+.four-slide-four {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: four-rotate 16s infinite;
+    animation-delay: -4s;
+}
+
+/* FILM ANIMATION */
+@keyframes four-rotate {
+
+    0%, 18.75% {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+        z-index: 4;
+        visibility: visible;
+    }
+
+    25%, 43.75% {
+        transform: translateX(-85%) scale(0.7);
+        opacity: 0.6;
+        z-index: 2;
+        visibility: visible;
+    }
+
+    50%, 68.75% {
+        transform: translateX(0) scale(0.5);
+        opacity: 0;
+        z-index: 1;
+        visibility: hidden;
+    }
+
+    75%, 93.75% {
+        transform: translateX(85%) scale(0.7);
+        opacity: 0.6;
+        z-index: 2;
+        visibility: visible;
+    }
+
+    100% {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+        z-index: 4;
+        visibility: visible;
+    }
+}
+
+/* FILM CAROUSEL */
+.poster-slide-one {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: poster-rotate 12s infinite;
+}
+
+.poster-slide-two {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: poster-rotate 12s infinite;
+    animation-delay: -8s;
+}
+
+.poster-slide-three {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    animation: poster-rotate 12s infinite;
+    animation-delay: -4s;
+}
+
+
+/* images */
+@keyframes poster-rotate {
+
+    0%, 25% {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+        z-index: 3;
+    }
+
+    33.33%, 58.33% {
+        transform: translateX(-85%) scale(0.7);
+        opacity: 0.6;
+        z-index: 1;
+    }
+
+    66.66%, 91.66% {
+        transform: translateX(85%) scale(0.7);
+        opacity: 0.6;
+        z-index: 1;
+    }
+
+    100% {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+        z-index: 3;
+    }
+}
+
+.poster-carousel:hover .four-slide-one {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .four-slide-two {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .four-slide-three {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .four-slide-four {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .poster-slide-one {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .poster-slide-two {
+    animation-play-state: paused;
+}
+
+.poster-carousel:hover .poster-slide-three {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .four-slide-one {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .four-slide-two {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .four-slide-three {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .four-slide-four {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .poster-slide-one {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .poster-slide-two {
+    animation-play-state: paused;
+}
+
+.poster-carousel:focus-within .poster-slide-three {
+    animation-play-state: paused;
+}
+
+/* projects */
+.individual-project {
+    display: none;
+    background-color: #fcebf5;
+    padding: 35px 10% 80px;
+    color: #301c26;
+    font-family: 'Darker Grotesque', sans-serif;
+}
+
+.individual-project:target {
+    display: block;
+}
+
+.individual-project:target ~ .poster-section {
+    display: none;
+}
+
+.poster-title {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #301c26;
+    margin: 0;
+}
+
+.poster-year {
+    font-size: 30px;
+    font-weight: 600;
+    color: #301c26;
+    margin: 0 0 10px;
+}
+
+.poster-application {
+    font-size: 23px;
+    font-weight: 500;
+    color: #301c26;
+    margin: 10px 0 20px;
+}
+
+.poster-description {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 24px;
+    color: #301c26;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.poster-project-image {
+    display: block;
+    width: 80%;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto;
+}
+
+
+/* FILM VIDEO PLAYER */
+.film-video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 30px auto;
+    background-color: #301c26;
+}
+
+/* buttons */
+.poster-back {
+    display: block;
+    width: fit-content;
+    background-color: #abd4d3;
+    color: #301c26;
+    font-family: 'Darker Grotesque', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 30px;
+    margin: 40px auto 0;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.poster-back:hover {
+    background-color: #a64765;
+    color: #fcebf5;
+}
+
+/* CAROUSEL */
+.poster-carousel {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    height: auto;
+    max-width: 1100px;
+    padding: 30px 20px;
+    margin: 40px auto;
+}
+
+.manual-slide {
+    display: block;
+    flex: 0 0 40%;
+    height: 450px;
+    scroll-snap-align: center;
+    transition: transform 0.3s ease;
+}
+
+.manual-slide:hover {
+    transform: scale(1.05);
+}
+
+.carousel-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* CAROUSEL SCROLLBAR */
+.poster-carousel::-webkit-scrollbar {
+    height: 12px;
+}
+
+.poster-carousel::-webkit-scrollbar-track {
+    background-color: #abd4d3;
+    border-radius: 10px;
+}
+
+.poster-carousel::-webkit-scrollbar-thumb {
+    background-color: #a64765;
+    border-radius: 10px;
+}
+
+/* CAROUSEL */
+#posters-main {
+    display: block;
+}
+
+#evites-main {
+    display: block;
+}
+
+#film-main {
+    display: block;
+}
+
+/* HIDE PROJECTS */
+.individual-project {
+    display: none;
+}
+
+/* DISPLAY SELECTED */
+.individual-project:target {
+    display: block;
+}
+
+/* HIDE CAROUSEL WHEN PROJECT IS SELECTED */
+.individual-project:target ~ #posters-main {
+    display: none;
+}
+
+.individual-project:target ~ #evites-main {
+    display: none;
+}
+
+.individual-project:target ~ #film-main {
+    display: none;
+}
